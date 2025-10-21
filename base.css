@@ -1,0 +1,113 @@
+html, body {
+    margin: 0;
+}
+body {
+    background-color: #f1f1f1;
+    display: flex;
+    justify-content: center;
+}
+
+.wrapper {
+    width: 1200px;
+    display: flex;
+    margin: 0 auto;
+    background-color: rgb(255, 255, 255);
+}
+.main {
+    display: flex;
+    flex-flow: column;
+    width: 85%;
+}
+.menu {
+    width: 15%;
+    background-color: rgb(202, 211, 211);
+    padding: 10px 20px 0px;
+}
+.header {
+    background-color: rgb(245, 241, 241);
+    min-height: 75px;
+    margin: 0 auto;     
+    display: block;
+    object-fit: cover;  
+}
+
+.content {
+    background-color: white;
+    min-height: 300px;
+    padding: 20px;
+}
+.footer {
+    background-color: lightgrey;
+    min-height: 150px;
+}
+.Titulo-principal {
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    text-align: center;
+}
+.sub-title{
+  text-align: center;
+  margin-top: -35px;
+}
+.text{
+    font-size: large;
+    font-family: 'Times New Roman', Times, serif;
+}
+.text2{
+    font-style: italic;
+    font-size: medium;
+    text-align: center;
+}
+.lista-menu{
+    margin-top: 25px;
+}
+.footer2{
+    margin-top: +10px;
+    text-align: center;
+    
+}
+.text3{
+    font-size: large;
+    font-family: 'Times New Roman', Times, serif;
+    margin-top: -10px;
+}
+
+table {
+    width: 100%;
+     border-collapse: collapse;
+}
+
+th, td { 
+    padding: 10px;
+    border: 1px solid #ccc;
+     text-align: left;
+     font-weight: normal;
+}
+
+th { 
+    background-color: #f2f2f2;
+}
+
+input{ 
+    margin-right: 15px;
+    margin-left: 5px;
+}
+
+.form3{
+    margin-right: 20px;
+}
+
+.atendimento{
+    text-align: center;
+}
+
+form{
+    text-align: center;
+}
+
+.title2{
+    text-align: center;
+}
+
+p{
+    font-family: 'Times New Roman', Times, serif;
+}

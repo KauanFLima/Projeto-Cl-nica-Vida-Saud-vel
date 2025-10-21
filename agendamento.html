@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clínica Vida Saudável - Agendamento</title>
+    <link rel="stylesheet" href="base.css">
+</head>
+
+<body>
+    <div class="wrapper">
+        <div class="menu">
+            <!--menu-->
+            <ul style="list-style-type: none;">
+                <li class="lista-menu"><a href="agendamento.html">Agendamentos</a></li>
+                <li class="lista-menu"><a href="Contato.html">Contato</a></li>
+                <li class="lista-menu"><a href="index.html">Home</a></li>
+                <li class="lista-menu"><a href="horario-atendimento.html">Horário de Atendimento</a></li>
+                <li class="lista-menu"><a href="sobre-nos.html">Sobre Nós</a></li>
+            </ul>
+        </div>
+
+        <div class="main">
+            <div class="header">
+                <img src="arquivos/banner 6.png" >
+                <!--header-->
+            </div>
+    
+            <div class="content">
+                <!--conteúdo-->
+                <h1 class="Titulo-principal">Agende sua consulta</h1>
+
+                <p>Na Clínica Vida Saudável, sua saúde é a nossa <strong>prioridade!</strong> Para garantir um atendimento de qualidade e sem esperas, oferecemos a opção de agendamento antecipado.</p>
+                <p>Escolha o melhor dia e horário para você e agende sua consulta de forma rápida e prática.</p>
+
+                <ul style="list-style-type: circle;">
+                    <li><b>Atendimentos com hora marcada</b></li>
+                    <li><b>Equipe qualificada e atenciosa</b></li>
+                    <li><b>Especialidades médicas e serviços de bem-estar</b></li><br><hr>
+                </ul>
+
+                <form name="agendamento" method="post" action="#">
+                    Nome<input type="text" name="Nome"> 
+                    Idade<input type="number" name="Idade" min="1" max="99"><br><br>
+                    E-mail<input type="text" name="E-mail"> 
+                    Telefone<input type="number" name="Telefone"><br><br>
+
+                    <select name="role">
+                        <option value="">Selecione o tipo de atendimento</option>
+                        <option value="Clínico Geral">Clínico Geral</option>
+                        <option value="Pediatria">Pediatria</option>
+                        <option value="Ginecologia e Obstetrícia">Ginecologia e Obstetrícia</option>
+                        <option value="Cardiologia">Cardiologia</option>
+                        <option value="Dermatologia">Dermatologia</option>
+                        <option value="Endocrinologia">Endocrinologia</option>
+                        <option value="Ortopedia">Ortopedia</option>
+                        <option value="Nutrição">Nutrição</option>
+                        <option value="Psicologia">Psicologia</option>
+                        <option value="Fisioterapia">Fisioterapia</option>
+                    </select>&nbsp; &nbsp; &nbsp; &nbsp;
+
+                    Selecione o dia<input type="date" name="data">&nbsp; &nbsp; &nbsp; &nbsp;
+
+                    <select name="horario">
+                        <option value="">Selecione o horario</option>
+                        <option value="">09:00h</option>
+                        <option value="">10:00h</option>
+                        <option value="">11:00h</option>
+                        <option value="">14:00h</option>
+                        <option value="">15:00h</option>
+                        <option value="">16:00h</option>
+                        <option value="">17:00h</option>
+                    </select>&nbsp; &nbsp; &nbsp;<br><br><br>
+                    <button type="submit" style="display: block; margin: 0 auto;">Enviar</button><br><br>
+                </form>
+
+                    <p>Fique tranquilo(a), a Clínica Vida Saudável entrará em contato com você próximo à data da sua consulta para confirmar o horário e garantir que tudo esteja certo para o seu atendimento.</p>
+                    <p>Se precisar alterar ou cancelar seu agendamento, entre em contato conosco com antecedência pelos nossos canais de atendimento:</p> 
+                    <ul style="list-style-type: none;"> 
+                        <li><b>Telefone: (11) 1234-5678</b></li>
+                        <li><b>WhatsApp: (11) 91234-5678</b></li>
+                    </ul>
+                    <p style="text-align: center;"><strong>Agradecemos pela confiança. Estamos cuidando da sua saúde com dedicação!</strong></p>
+            </div>
+    
+            <div class="footer">
+                <!--rodapé-->
+                 <ul style="list-style-type: none;">
+                    <li class="footer2"><b>Endereço:</b> Rua Rego Freitas, 270 – Vila Buarque – São Paulo/SP </li>
+                    <li class="footer2"><b>Telefone:</b> (11) 1234-5678 </li>
+                    <li class="footer2"><b>WhatsApp:</b> (11) 91234-5678 </li>
+                    <li class="footer2"><b>E-mail:</b> contato@clinicavida.com.br</li>
+                    <p style="text-align: center;">&copy;<strong>Kauan Lima - Todos os Direitos Reservados</strong></p>
+                 </ul>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
